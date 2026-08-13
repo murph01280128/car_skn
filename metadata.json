@@ -1,0 +1,8 @@
+{
+  "name": "Remix ระบบขอใช้รถยนต์ สำนักงานคุมประพฤติจังหวัดสกลนคร",
+  "description": "ระบบจองและขอใช้รถยนต์ราชการ ออนไลน์ พร้อมระบบอนุมัติ ติดตามสถานะเรียลไทม์ และการแจ้งเตือน สำนักงานคุมประพฤติจังหวัดสกลนคร",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
