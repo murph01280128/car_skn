@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #1b2e80;
+  --navy-900: #22399e;
+  --navy-800: #2c49be;
+  --blue-700: #1d3f9e;
+  --blue-500: #2f65d4;
+  --blue-300: #7aa3ec;
+  --gold-500: #e2a93a;
+  --gold-300: #f3cd7e;
+  --ink: #0d1330;
+  --paper: #ffffff;
+  --paper-dim: rgba(255, 255, 255, 0.86);
+  --line: rgba(255, 255, 255, 0.28);
+  --shadow-soft: 0 20px 60px rgba(5, 11, 38, 0.45);
+}
+
+@theme {
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-blue-700: var(--blue-700);
+  --color-blue-500: var(--blue-500);
+  --color-blue-300: var(--blue-300);
+  --color-gold-500: var(--gold-500);
+  --color-gold-300: var(--gold-300);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --shadow-soft: var(--shadow-soft);
+}
+
+.bg-royal-gradient {
+  background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 50%, var(--blue-700) 100%);
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, var(--gold-500) 0%, var(--gold-300) 100%);
+}
+
+.border-line-dim {
+  border-color: var(--line);
+}
+
+.shadow-royal {
+  box-shadow: var(--shadow-soft);
+}
